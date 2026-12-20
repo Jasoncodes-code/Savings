@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fff8ec" />
+  <title>Sprout — Save with your buddies</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Sprout home">
+        <span class="brand-mark">$</span>
+        <span>sprout<span class="brand-dot">.</span></span>
+      </a>
+      <div class="topbar-actions">
+        <button class="icon-button" aria-label="Open notifications"><span>✦</span><i></i></button>
+        <button class="avatar" aria-label="Open your profile">A</button>
+      </div>
+    </header>
+
+    <main class="page-content">
+      <section class="welcome-row">
+        <div>
+          <p class="eyebrow">SATURDAY, OCTOBER 24</p>
+          <h1>Hey, how are you! <span class="wave">👋</span></h1>
+          <p class="subcopy">Which money buddy are we growing today?</p>
+        </div>
+        <div class="streak-pill"><span class="flame">🔥</span><strong>4</strong><span>day streak</span></div>
+      </section>
+
+      <section class="buddy-strip" aria-labelledby="buddy-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">YOUR CREW</p>
+            <h2 id="buddy-heading">Money buddies</h2>
+          </div>
+          <button class="text-button" id="manageBtn">Manage <span>→</span></button>
+        </div>
+        <div class="buddy-list" id="buddyList">
+          <button class="buddy-card active" data-buddy="Milo" data-goal="120" data-saved="78" data-deadline="Dec 18" data-color="blue">
+            <span class="buddy-icon blue">🐼</span>
+            <span class="buddy-name">Milo</span>
+            <span class="buddy-goal">New skateboard</span>
+            <span class="buddy-progress"><i style="width: 65%"></i></span>
+          </button>
+          <button class="buddy-card" data-buddy="Pip" data-goal="30" data-saved="18" data-deadline="Nov 02" data-color="yellow">
+            <span class="buddy-icon yellow">🐸</span>
+            <span class="buddy-name">Pip</span>
+            <span class="buddy-goal">Movie night</span>
+            <span class="buddy-progress"><i style="width: 60%"></i></span>
+          </button>
+          <button class="buddy-card" data-buddy="Bubbles" data-goal="75" data-saved="22" data-deadline="Jan 10" data-color="pink">
+            <span class="buddy-icon pink">🐳</span>
+            <span class="buddy-name">Bubbles</span>
+            <span class="buddy-goal">Art supplies</span>
+            <span class="buddy-progress"><i style="width: 29%"></i></span>
+          </button>
+          <button class="add-buddy" id="addBuddyBtn"><span>+</span><strong>New buddy</strong></button>
+        </div>
+      </section>
+
+      <section class="dashboard-grid">
+        <article class="tree-card">
+          <div class="card-topline"><span class="leaf-label">MILO'S MONEY TREE</span><button class="more-btn" aria-label="More options">•••</button></div>
+          <div class="tree-layout">
+            <div class="tree-copy">
+              <h2>Look how tall<br /><em>we've grown!</em></h2>
+              <div class="amount"><span>$</span><strong id="savedAmount">78</strong><small> / $<span id="goalAmount">120</span></small></div>
+              <div class="progress-line"><span id="progressLine" style="width:65%"></span></div>
+              <p class="progress-text"><strong id="percentText">65%</strong> of the way to your goal</p>
+              <div class="money-actions">
+                <button class="primary-button" id="logMoneyBtn"><span>＋</span> Log money</button>
+                <button class="secondary-button" id="withdrawMoneyBtn"><span>−</span> Withdraw</button>
+              </div>
+            </div>
+            <div class="tree-scene" aria-label="A growing money tree with 65 percent of its leaves">
+              <div class="sunburst"></div><span class="cloud cloud-one">☁</span><span class="cloud cloud-two">☁</span>
+              <div class="tree-canopy canopy-back"></div><div class="tree-canopy canopy-main"><span class="coin coin-one">$</span><span class="coin coin-two">$</span><span class="coin coin-three">$</span><span class="coin coin-four">$</span><span class="coin coin-five">$</span></div>
+              <div class="tree-trunk"><span></span><span></span></div>
+              <div class="tree-ground"></div><span class="sprout-sticker">✦</span>
+            </div>
+          </div>
+          <div class="goal-footer"><span class="target-icon">◎</span><span>Goal date: <strong id="deadlineText">December 18, 2026</strong></span><span class="on-track">On track!</span></div>
+        </article>
+
+        <aside class="side-column">
+          <article class="mini-card balance-card">
+            <div class="mini-card-head"><span>MY TOTAL SAVINGS</span><span class="sparkle">✦</span></div>
+            <div class="total-value">$118<span>.50</span></div>
+            <div class="change"><span>↗</span> $12.50 this month</div>
+            <div class="confetti confetti-a"></div><div class="confetti confetti-b"></div><div class="confetti confetti-c"></div>
+          </article>
+          <article class="mini-card tip-card"><span class="tip-star">✿</span><div><p class="eyebrow">BUDDY TIP</p><p>Small coins make <strong>big dreams</strong> come true!</p></div><span class="tip-arrow">→</span></article>
+        </aside>
+      </section>
+
+      <section class="activity-section">
+        <div class="section-heading"><div><p class="eyebrow">YOUR MONEY STORY</p><h2>Recent activity</h2></div><button class="text-button" id="historyBtn">See all <span>→</span></button></div>
+        <div class="activity-list" id="activityList"></div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Main navigation"><a class="selected" href="#"><span>⌂</span>Home</a><a href="#buddy-heading"><span>♡</span>Buddies</a><a href="#activityList"><span>◔</span>Activity</a><a href="#"><span>⚙</span>Settings</a></nav>
+  </div>
+
+  <div class="modal-backdrop" id="moneyModal" hidden><div class="modal" role="dialog" aria-modal="true" aria-labelledby="moneyTitle"><button class="close-modal" data-close="moneyModal" aria-label="Close">×</button><span class="modal-buddy">🐼</span><p class="eyebrow">MILO'S MONEY TREE</p><h2 id="moneyTitle">Add some sunshine!</h2><p class="modal-copy">How much money are you adding to Milo today?</p><label for="moneyInput">Amount</label><div class="input-wrap"><span>$</span><input id="moneyInput" type="number" min="0.01" step="0.01" placeholder="0.00" /></div><div class="quick-adds"><button data-amount="1">+$1</button><button data-amount="5">+$5</button><button data-amount="10">+$10</button></div><button class="primary-button full" id="saveMoneyBtn">Grow the tree <span>→</span></button></div></div>
+  <div class="modal-backdrop" id="withdrawModal" hidden><div class="modal" role="dialog" aria-modal="true" aria-labelledby="withdrawTitle"><button class="close-modal" data-close="withdrawModal" aria-label="Close">×</button><span class="modal-buddy withdraw-buddy">↘</span><p class="eyebrow" id="withdrawBuddyLabel">MILO'S MONEY TREE</p><h2 id="withdrawTitle">Take some money out</h2><p class="modal-copy">How much would you like to withdraw from this buddy?</p><label for="withdrawInput">Amount</label><div class="input-wrap"><span>$</span><input id="withdrawInput" type="number" min="0.01" step="0.01" placeholder="0.00" /></div><p class="available-text">Available: $<strong id="availableAmount">78.00</strong></p><p class="growth-warning" id="growthWarning" hidden></p><button class="primary-button full withdraw-button" id="confirmWithdrawBtn">Withdraw money <span>→</span></button></div></div>
+  <div class="modal-backdrop" id="buddyModal" hidden><div class="modal" role="dialog" aria-modal="true" aria-labelledby="buddyTitle"><button class="close-modal" data-close="buddyModal" aria-label="Close">×</button><span class="modal-buddy">🌱</span><p class="eyebrow">NEW ADVENTURE</p><h2 id="buddyTitle">Make a new buddy</h2><p class="modal-copy">Give a dream a name and watch it grow.</p><label for="buddyNameInput">Buddy name</label><input class="text-input" id="buddyNameInput" placeholder="e.g. Sunny" maxlength="14" /><label for="buddyGoalInput">What are you saving for?</label><input class="text-input" id="buddyGoalInput" placeholder="e.g. A comic book" maxlength="24" /><button class="primary-button full" id="createBuddyBtn">Add to my crew <span>→</span></button></div></div>
+  <div class="modal-backdrop" id="historyModal" hidden><div class="modal history-modal" role="dialog" aria-modal="true" aria-labelledby="historyTitle"><button class="close-modal" data-close="historyModal" aria-label="Close">×</button><span class="modal-buddy history-buddy">↺</span><p class="eyebrow">YOUR MONEY STORY</p><h2 id="historyTitle">Full history</h2><p class="modal-copy">Every deposit and withdrawal in one place.</p><div class="history-list" id="historyList"></div></div></div>
+  <div class="toast" id="toast" role="status">Nice! Your tree is growing 🌱</div>
+  <script src="script.js?v=4"></script>
+</body>
+</html>
